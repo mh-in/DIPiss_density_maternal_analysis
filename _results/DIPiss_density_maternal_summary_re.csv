@@ -1,0 +1,4 @@
+"Region","Region_label","alp_locations","com_locations","alp_maternal","com_maternal","total_hybrids","rarer_species","rarer_density_prop","rarer_maternal_prop","overrepresentation","binom_p"
+"ByF","Bavarian Forest",37,6,20,11,31,"D. complanatum",0.13953488372093,0.354838709677419,2.54301075268817,0.00221026272198677
+"Har","Harz Mountains",18,58,3,1,4,"D. alpinum",0.236842105263158,0.75,3.16666666666667,0.0437021853730404
+"ThF","Thuringian Forest",7,8,1,4,5,"D. alpinum",0.466666666666667,0.2,0.428571428571429,0.956848724279835

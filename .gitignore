@@ -1,0 +1,23 @@
+# tempo etc
+*.html
+*.pdf
+*.docx
+*.png
+*.js
+
+
+# R etc
+.Rproj.user
+*.Rproj
+.Rhistory
+.quarto
+.RData
+
+
+# macOS temp
+.DS_Store
+
+# Others
+/.quarto/
+.aider*
+_scripts/.vdoc.*
