@@ -1,1 +1,1 @@
-Repository for supplementary analysis scripts for Fig S4 for the paper: "Diphasiastrum × issleri (Issler’s clubmoss, Lycopodiaceae) in Germany is the result of multiple independent hybridization events, and this is favored by obligate outcrossing of the parent species"
+Repository for analysis scripts for Table 2 and Fig S4 for the paper: "Diphasiastrum × issleri (Issler’s clubmoss, Lycopodiaceae) in Germany is the result of multiple independent hybridization events, and this is favored by obligate outcrossing of the parent species"
